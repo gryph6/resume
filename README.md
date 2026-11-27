@@ -1,17 +1,8 @@
-# Resume
+Griffin Solimini's Resume
 
-The active resume uses a layout inspired by [Jake's Resume](https://github.com/jakegut/resume), with serif typography, ruled small-cap headings, compact bullets, and a centered contact header. Content remains in sections/; formatting is in jake-resume.sty. The archived resume2023.tex still uses Awesome CV.
+Two versions share the layout and section files:
 
-## Compile
+- `resume-positron.tex`: cut-down version with the original Positron bullet selection and no personal projects.
+- `resume-comprehensive.tex`: all experience bullets plus personal projects. It enables `\comprehensiveresumetrue`; additional bullets in shared sections are guarded by `\ifcomprehensiveresume ... \fi`.
 
-Install MiKTeX on Windows, enable missing-package installation, and open a new terminal in this directory:
-
-```powershell
-pdflatex -interaction=nonstopmode -halt-on-error resume-positron.tex
-```
-
-Alternatively, upload the repo to Overleaf, select resume-positron.tex as the main document, and use pdfLaTeX. The archived resume2023.tex requires XeLaTeX.
-
-The checked-in resume.pdf predates this conversion. Compiling resume-positron.tex creates resume-positron.pdf. Review page count and line wrapping after compiling; all existing content was preserved.
-
-
+Run `make` to build both PDFs in `build/`, or `make resume-positron` / `make resume-comprehensive` to build one version.

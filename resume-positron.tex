@@ -1,13 +1,8 @@
-% Layout inspired by https://github.com/jakegut/resume
 \documentclass[letterpaper,11pt]{article}
-\usepackage{jake-resume}
+\usepackage{style/resume-layout}
 \begin{document}
-\begin{center}
-{\Huge\scshape\bfseries Griffin Solimini}\\[3pt]
-\small Seattle, WA\\[2pt]
-513-535-1392 $|$ \href{mailto:griffin.solimini@gmail.com}{\underline{griffin.solimini@gmail.com}}
-\end{center}
-\input{sections/experience.tex}
-\input{sections/graduate-projects.tex}
-\input{sections/education.tex}
+\input{sections/header.tex}
+\input{sections/experience/index.tex}
+\input{sections/graduate-projects/index.tex}
+\input{sections/education/index.tex}
 \end{document}
