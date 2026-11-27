@@ -4,3 +4,8 @@
 *.bcf
 *.run.xml
 *xmpi
+
+.DS_Store
+*.fls
+*.fdb_latexmk
+*.synctex.gz
